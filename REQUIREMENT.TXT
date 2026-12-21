@@ -1,0 +1,20 @@
+# Data Processing
+pandas
+numpy
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+
+# Dataset Download
+ucimlrepo
+
+# Model Saving and Loading
+joblib
+
+# Web Application
+streamlit
