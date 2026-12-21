@@ -1,20 +1,8 @@
-# Data Processing
+streamlit
 pandas
 numpy
-
-# Data Visualization
+scikit-learn
+joblib
 matplotlib
 seaborn
 plotly
-
-# Machine Learning
-scikit-learn
-
-# Dataset Download
-ucimlrepo
-
-# Model Saving and Loading
-joblib
-
-# Web Application
-streamlit
